@@ -33,5 +33,3 @@ I’m an Electronics and Communication Engineering student in Jaipur. I like tak
 I’m open to collaborating on electronics, IoT and open-source projects. If your circuit stops working at midnight, check the loose wire first. I learned that one the long way.
 
 </details>
-
-<sub>Solar System design inspired by [GitSkins](https://gitskins.com) · [Profile source](https://github.com/tusharsharma4/tusharsharma4)</sub>
