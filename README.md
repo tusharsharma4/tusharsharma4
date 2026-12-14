@@ -1,20 +1,20 @@
-<a href="https://github.com/tusharsharma4"><img src="./orbit/solar.svg" width="100%" alt="Tushar Sharma’s solar system with TypeScript, HTML, JavaScript and CSS orbiting his avatar"></a>
+<a href="https://github.com/tusharsharma4"><img src="./solar.svg" width="100%" alt="Tushar Sharma’s solar system with TypeScript, HTML, JavaScript and CSS orbiting his avatar"></a>
 
 I’m the sun, my languages are the planets, and my projects are their moons.
 
-<img src="./orbit/sun.svg" width="100%" alt="Tushar Sharma · I build embedded systems, IoT devices and web apps.">
+<img src="./sun.svg" width="100%" alt="Tushar Sharma · I build embedded systems, IoT devices and web apps.">
 
 <p align="center">
-  <a href="https://github.com/tusharsharma4/Voluma"><img src="./orbit/moon1.svg" width="49%" alt="Voluma · 3D book library"></a>
-  <a href="https://github.com/tusharsharma4/Personal-Portfolio"><img src="./orbit/moon2.svg" width="49%" alt="Personal-Portfolio · My projects and skills"></a>
+  <a href="https://github.com/tusharsharma4/Voluma"><img src="./moon1.svg" width="49%" alt="Voluma · 3D book library"></a>
+  <a href="https://github.com/tusharsharma4/Personal-Portfolio"><img src="./moon2.svg" width="49%" alt="Personal-Portfolio · My projects and skills"></a>
   <br>
-  <a href="https://github.com/tusharsharma4/Robbo-Soccer"><img src="./orbit/moon3.svg" width="49%" alt="Robbo-Soccer · Robotics project"></a>
-  <a href="https://github.com/tusharsharma4/tusharsharma4"><img src="./orbit/moon4.svg" width="49%" alt="tusharsharma4 · Profile source"></a>
+  <a href="https://github.com/tusharsharma4/Robbo-Soccer"><img src="./moon3.svg" width="49%" alt="Robbo-Soccer · Robotics project"></a>
+  <a href="https://github.com/tusharsharma4/tusharsharma4"><img src="./moon4.svg" width="49%" alt="tusharsharma4 · Profile source"></a>
 </p>
 
-<img src="./orbit/planets.svg" width="100%" alt="Language breakdown for TypeScript, HTML, JavaScript and CSS">
+<img src="./planets.svg" width="100%" alt="Language breakdown for TypeScript, HTML, JavaScript and CSS">
 
-<img src="./orbit/log.svg" width="100%" alt="26 weeks of GitHub contributions, streaks and contributions this year">
+<img src="./log.svg" width="100%" alt="26 weeks of GitHub contributions, streaks and contributions this year">
 
 [Portfolio](https://tushar-sharma.in) · [LinkedIn](https://www.linkedin.com/in/tusharsharma04/) · [Instagram](https://instagram.com/tusharsharmareal) · [Email](mailto:tusharsharmabs05@gmail.com)
 
